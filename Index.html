@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ana Halyta | Portfólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- CABEÇALHO -->
+    <header class="header">
+      <a href="#sobre" class="logo">A</a>
+
+      <nav class="nav">
+        <a href="#sobre" data-i18n="nav_about">Sobre</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#contato" data-i18n="nav_contact">Contato</a>
+      </nav>
+
+      <div class="lang">
+        <button data-lang="pt" class="active" aria-label="Português">
+          <img src="https://flagcdn.com/w40/br.png" alt="Brasil" />
+        </button>
+        <button data-lang="en" aria-label="English">
+          <img src="https://flagcdn.com/w40/us.png" alt="United States" />
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- SOBRE MIM -->
+      <section id="sobre" class="hero">
+        <div class="avatar">A</div>
+        <div class="hero-text">
+          <h1 data-i18n="hello">Olá, sou <span>Ana Halyta!</span></h1>
+          <p data-i18n="about_p1"></p>
+          <p data-i18n="about_p2"></p>
+          <p data-i18n="about_p3"></p>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <h2 data-i18n="skills_title">Skills</h2>
+        <div class="grid skills">
+          <div class="card">
+            <h3 data-i18n="sk_lang">Linguagens</h3>
+            <div class="chips"><span>JavaScript</span><span>Python</span></div>
+          </div>
+          <div class="card">
+            <h3 data-i18n="sk_markup">Marcação</h3>
+            <div class="chips"><span>HTML5</span><span>CSS3</span></div>
+          </div>
+          <div class="card">
+            <h3 data-i18n="sk_db">Banco de Dados</h3>
+            <div class="chips"><span>PostgreSQL</span><span>MySQL</span></div>
+          </div>
+          <div class="card">
+            <h3 data-i18n="sk_fw">Frameworks</h3>
+            <div class="chips"><span>Next.js</span><span>React</span></div>
+          </div>
+          <div class="card">
+            <h3 data-i18n="sk_tools">Ferramentas</h3>
+            <div class="chips">
+              <span>Git</span><span>GitHub</span><span>VS Code</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contato" class="section">
+        <h2 data-i18n="contact_title">Contato</h2>
+        <div class="contacts">
+          <a href="mailto:anahalyta2022@gmail.com">✉ Email</a>
+          <a
+            href="https://github.com/AnaHalyta21"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <a
+            href="https://linkedin.com/in/ana-halyta-12b514310/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">© 2026 Ana Halyta</footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
